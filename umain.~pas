@@ -1,0 +1,24 @@
+unit umain;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs;
+
+type
+  Tfutama = class(TForm)
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  futama: Tfutama;
+
+implementation
+
+{$R *.dfm}
+
+end.
